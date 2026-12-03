@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, ich bin Tarek 👋
 
-<!--
-**6are8/6are8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Sc. Informatik (TU Dortmund, Nebenfach Wirtschaftswissenschaften) · Essen, NRW  
+Interessen: **Python-Backends**, **ERP-Prozesse** und **KI in echten Anwendungen**
 
-Here are some ideas to get you started:
+### Projekte
+| Projekt | Worum geht's | Stack |
+|---|---|---|
+| [Plan-Smart](https://github.com/6are8/Plan-Smart) | KI-gestützter Tagesassistent (Teamprojekt, TU Dortmund): Morgenplan, Abend-Reflexion, Journal mit lokalem LLM. Mein Schwerpunkt: Datenbank | Python · Flask · SQLAlchemy · JWT · Ollama · Angular |
+| Bachelorarbeit (Repo privat, HAII-Gruppe) | Python-Backend für eine Android-App, das per LLM personalisierte Mikro-Herausforderungen erzeugt; einwöchige Feldstudie mit echten Nutzer:innen | Python · FastAPI · SQLAlchemy · Kotlin · LLM |
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+`Python` `FastAPI` `Flask` `SQLAlchemy` `SQL` `Git` `Kotlin` `Angular/TypeScript` `Docker`
